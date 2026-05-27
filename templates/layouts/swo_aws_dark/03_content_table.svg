@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="1280" height="720" viewBox="0 0 1280 720">
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1280" height="720" fill="#0d0d0d"/>
+
+  <!-- Header -->
+  <g id="header">
+    <text x="50" y="54" font-size="12" font-family="Arial" fill="#f7675e" letter-spacing="2">{{SECTION_NAME}}</text>
+    <text x="50" y="96" font-size="28" font-weight="bold" font-family="Arial" fill="#ffffff">{{PAGE_TITLE}}</text>
+  </g>
+
+  <!-- Table -->
+  <g id="table">
+
+    <!-- Table header row -->
+    <rect x="50" y="118" width="1180" height="40" fill="#262626" rx="2"/>
+    <text x="70" y="144" font-size="12" font-weight="bold" font-family="Arial" fill="#62c7ef">{{THEAD_COL1}}</text>
+    <text x="424" y="144" font-size="12" font-weight="bold" font-family="Arial" fill="#62c7ef">{{THEAD_COL2}}</text>
+
+    <!-- Vertical divider in header -->
+    <line x1="400" y1="118" x2="400" y2="158" stroke="#3d3d3d" stroke-width="1"/>
+
+    <!-- Row 1 -->
+    <rect x="50" y="158" width="1180" height="62" fill="#1a1a1a" rx="0"/>
+    <line x1="50" y1="220" x2="1230" y2="220" stroke="#2c2c2c" stroke-width="1"/>
+    <text x="70" y="181" font-size="12" font-weight="bold" font-family="Arial" fill="#ffffff">{{ROW1_TERM}}</text>
+    <text x="424" y="181" font-size="11" font-family="Arial" fill="#ffffff">{{ROW1_DEF_L1}}</text>
+    <text x="424" y="198" font-size="11" font-family="Arial" fill="#a1a7ae">{{ROW1_DEF_L2}}</text>
+    <line x1="400" y1="158" x2="400" y2="220" stroke="#2c2c2c" stroke-width="1"/>
+
+    <!-- Row 2 -->
+    <line x1="50" y1="282" x2="1230" y2="282" stroke="#2c2c2c" stroke-width="1"/>
+    <text x="70" y="243" font-size="12" font-weight="bold" font-family="Arial" fill="#ffffff">{{ROW2_TERM}}</text>
+    <text x="424" y="243" font-size="11" font-family="Arial" fill="#ffffff">{{ROW2_DEF_L1}}</text>
+    <text x="424" y="260" font-size="11" font-family="Arial" fill="#a1a7ae">{{ROW2_DEF_L2}}</text>
+    <line x1="400" y1="220" x2="400" y2="282" stroke="#2c2c2c" stroke-width="1"/>
+
+    <!-- Row 3 -->
+    <rect x="50" y="282" width="1180" height="62" fill="#1a1a1a" rx="0"/>
+    <line x1="50" y1="344" x2="1230" y2="344" stroke="#2c2c2c" stroke-width="1"/>
+    <text x="70" y="305" font-size="12" font-weight="bold" font-family="Arial" fill="#ffffff">{{ROW3_TERM}}</text>
+    <text x="424" y="305" font-size="11" font-family="Arial" fill="#ffffff">{{ROW3_DEF_L1}}</text>
+    <text x="424" y="322" font-size="11" font-family="Arial" fill="#a1a7ae">{{ROW3_DEF_L2}}</text>
+    <line x1="400" y1="282" x2="400" y2="344" stroke="#2c2c2c" stroke-width="1"/>
+
+    <!-- Row 4 -->
+    <line x1="50" y1="406" x2="1230" y2="406" stroke="#2c2c2c" stroke-width="1"/>
+    <text x="70" y="367" font-size="12" font-weight="bold" font-family="Arial" fill="#ffffff">{{ROW4_TERM}}</text>
+    <text x="424" y="367" font-size="11" font-family="Arial" fill="#ffffff">{{ROW4_DEF_L1}}</text>
+    <text x="424" y="384" font-size="11" font-family="Arial" fill="#a1a7ae">{{ROW4_DEF_L2}}</text>
+    <line x1="400" y1="344" x2="400" y2="406" stroke="#2c2c2c" stroke-width="1"/>
+
+    <!-- Row 5 -->
+    <rect x="50" y="406" width="1180" height="62" fill="#1a1a1a" rx="0"/>
+    <line x1="50" y1="468" x2="1230" y2="468" stroke="#2c2c2c" stroke-width="1"/>
+    <text x="70" y="429" font-size="12" font-weight="bold" font-family="Arial" fill="#ffffff">{{ROW5_TERM}}</text>
+    <text x="424" y="429" font-size="11" font-family="Arial" fill="#ffffff">{{ROW5_DEF_L1}}</text>
+    <text x="424" y="446" font-size="11" font-family="Arial" fill="#a1a7ae">{{ROW5_DEF_L2}}</text>
+    <line x1="400" y1="406" x2="400" y2="468" stroke="#2c2c2c" stroke-width="1"/>
+
+    <!-- Row 6 -->
+    <line x1="50" y1="530" x2="1230" y2="530" stroke="#2c2c2c" stroke-width="1"/>
+    <text x="70" y="491" font-size="12" font-weight="bold" font-family="Arial" fill="#ffffff">{{ROW6_TERM}}</text>
+    <text x="424" y="491" font-size="11" font-family="Arial" fill="#ffffff">{{ROW6_DEF_L1}}</text>
+    <text x="424" y="508" font-size="11" font-family="Arial" fill="#a1a7ae">{{ROW6_DEF_L2}}</text>
+    <line x1="400" y1="468" x2="400" y2="530" stroke="#2c2c2c" stroke-width="1"/>
+
+    <!-- Row 7 -->
+    <rect x="50" y="530" width="1180" height="62" fill="#1a1a1a" rx="0"/>
+    <line x1="50" y1="592" x2="1230" y2="592" stroke="#2c2c2c" stroke-width="1"/>
+    <text x="70" y="553" font-size="12" font-weight="bold" font-family="Arial" fill="#ffffff">{{ROW7_TERM}}</text>
+    <text x="424" y="553" font-size="11" font-family="Arial" fill="#ffffff">{{ROW7_DEF_L1}}</text>
+    <text x="424" y="570" font-size="11" font-family="Arial" fill="#a1a7ae">{{ROW7_DEF_L2}}</text>
+    <line x1="400" y1="530" x2="400" y2="592" stroke="#2c2c2c" stroke-width="1"/>
+
+    <!-- Table outer border -->
+    <rect x="50" y="118" width="1180" height="474" fill="none" stroke="#3d3d3d" stroke-width="1" rx="2"/>
+
+  </g>
+
+  <!-- Footer -->
+  <g id="footer">
+    <text x="50" y="700" font-size="8" font-weight="bold" font-family="Arial" fill="#ffffff">{{PAGE_NUM}}</text>
+    <image href="swo_logo.svg" x="1153" y="672" width="87" height="31" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+
+</svg>

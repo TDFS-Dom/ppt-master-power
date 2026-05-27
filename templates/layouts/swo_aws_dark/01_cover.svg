@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <clipPath id="coverRightClip">
+      <rect x="492" y="0" width="788" height="720"/>
+    </clipPath>
+  </defs>
+
+  <!-- Dark base -->
+  <rect x="0" y="0" width="1280" height="720" fill="#0d0d0d"/>
+
+  <!-- Right: full-bleed background photo -->
+  <image href="cover_speed_bg.jpg" x="492" y="0" width="788" height="720"
+         clip-path="url(#coverRightClip)" preserveAspectRatio="xMidYMid slice"/>
+
+  <!-- Left dark panel -->
+  <rect x="0" y="0" width="492" height="720" fill="#0d0d0d"/>
+  <line x1="492" y1="0" x2="492" y2="720" stroke="#3a3a3a" stroke-width="1"/>
+
+  <!-- SWO logo top-left -->
+  <image href="swo_logo.svg" x="58" y="68" width="110" height="62" preserveAspectRatio="xMinYMid meet"/>
+
+  <!-- Eyebrow -->
+  <text x="58" y="198" font-size="13" font-weight="bold" font-family="Arial" fill="#f7675e" letter-spacing="2">{{EYEBROW}}</text>
+
+  <!-- Title -->
+  <text x="58" y="268" font-size="52" font-weight="bold" font-family="Arial" fill="#ffffff">{{TITLE_LINE1}}</text>
+  <text x="58" y="332" font-size="52" font-weight="bold" font-family="Arial" fill="#ffffff">{{TITLE_LINE2}}</text>
+  <text x="58" y="396" font-size="52" font-weight="bold" font-family="Arial" fill="#ffffff">{{TITLE_LINE3}}</text>
+
+  <!-- Name box -->
+  <rect x="58" y="444" width="374" height="34" fill="none" stroke="#4e535a" stroke-width="1"/>
+  <text x="66" y="466" font-size="14" font-family="Arial" fill="#a1a7ae">{{NAME}}</text>
+
+  <!-- Date box -->
+  <rect x="58" y="484" width="374" height="34" fill="none" stroke="#4e535a" stroke-width="1"/>
+  <text x="66" y="506" font-size="14" font-family="Arial" fill="#a1a7ae">{{DATE}}</text>
+
+  <!-- SWO logo bottom-left (large) -->
+  <image href="swo_logo.svg" x="58" y="618" width="150" height="84" preserveAspectRatio="xMinYMid meet"/>
+
+  <!-- Page number -->
+  <text x="58" y="700" font-size="8" font-weight="bold" font-family="Arial" fill="#ffffff">{{PAGE_NUM}}</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <clipPath id="chapImgClip">
+      <rect x="0" y="0" width="1280" height="720"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1280" height="720" fill="#0d0d0d"/>
+
+  <!-- Full-bleed dark background texture -->
+  <image href="chapter_bg.png" x="0" y="0" width="1280" height="720"
+         clip-path="url(#chapImgClip)" preserveAspectRatio="xMidYMid slice"/>
+
+  <!-- Dark overlay -->
+  <rect x="0" y="0" width="1280" height="720" fill="#0d0d0d" fill-opacity="0.6"/>
+
+  <!-- Left: white circle with chapter number -->
+  <g id="chapter-circle">
+    <circle cx="200" cy="360" r="135" fill="#ffffff"/>
+    <text x="200" y="340" text-anchor="middle" font-size="72" font-weight="bold"
+          font-family="Arial" fill="#0d0d0d">{{CHAPTER_NUM}}</text>
+    <text x="200" y="395" text-anchor="middle" font-size="14" font-family="Arial"
+          fill="#4d5056">CHAPTER</text>
+  </g>
+
+  <!-- Right: dark semi-transparent panel with chapter title -->
+  <g id="chapter-panel">
+    <rect x="400" y="280" width="810" height="82" fill="#262626" fill-opacity="0.75" rx="2"/>
+    <rect x="400" y="374" width="810" height="82" fill="#262626" fill-opacity="0.75" rx="2"/>
+
+    <!-- Bullet + chapter title -->
+    <text x="436" y="331" font-size="14" font-family="Arial" fill="#62c7ef">•</text>
+    <text x="460" y="331" font-size="18" font-weight="bold" font-family="Arial" fill="#ffffff">{{CHAPTER_TITLE}}</text>
+
+    <!-- Chapter description -->
+    <text x="436" y="424" font-size="14" font-family="Arial" fill="#62c7ef">•</text>
+    <text x="460" y="424" font-size="18" font-weight="bold" font-family="Arial" fill="#ffffff">{{CHAPTER_DESC}}</text>
+  </g>
+
+  <!-- Logo -->
+  <g id="logo">
+    <image href="swo_logo.svg" x="1153" y="672" width="87" height="31"
+           preserveAspectRatio="xMidYMid meet"/>
+  </g>
+
+</svg>

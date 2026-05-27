@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <clipPath id="bgClip">
+      <rect x="0" y="0" width="1280" height="720"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1280" height="720" fill="#0d0d0d"/>
+  <image href="content_bg.png" x="0" y="-90" width="1280" height="854"
+         clip-path="url(#bgClip)" preserveAspectRatio="xMidYMid slice"/>
+  <rect x="0" y="0" width="1280" height="720" fill="#0d0d0d" fill-opacity="0.62"/>
+
+  <!-- Header -->
+  <g id="header">
+    <text x="50" y="54" font-size="12" font-family="Arial" fill="#62c7ef" letter-spacing="2">{{SECTION_NAME}}</text>
+    <text x="50" y="96" font-size="28" font-weight="bold" font-family="Arial" fill="#ffffff">{{PAGE_TITLE}}</text>
+  </g>
+
+  <!-- Optional CTA callout top-right (coral box) -->
+  <g id="cta-callout">
+    <rect x="910" y="30" width="320" height="72" fill="#f7675e" rx="4"/>
+    <text x="926" y="58" font-size="14" font-weight="bold" font-family="Arial" fill="#ffffff">{{CTA_LINE_1}}</text>
+    <text x="926" y="82" font-size="12" font-family="Arial" fill="#ffffff">{{CTA_LINE_2}}</text>
+  </g>
+
+  <!-- Top row: 5 icon cards -->
+  <g id="cards-top-row">
+
+    <!-- Card 1 -->
+    <g id="card-1">
+      <rect x="50" y="118" width="218" height="265" fill="#262626" rx="4"/>
+      <use data-icon="tabler-outline/layout-list" x="114" y="136" width="36" height="36" fill="#ffffff"/>
+      <text x="80" y="202" font-size="13" font-weight="bold" font-family="Arial" fill="#62c7ef">{{CARD1_TITLE}}</text>
+      <text x="66" y="226" font-size="10" font-family="Arial" fill="#ffffff">• {{CARD1_POINT_1}}</text>
+      <text x="66" y="244" font-size="10" font-family="Arial" fill="#ffffff">• {{CARD1_POINT_2}}</text>
+      <text x="66" y="262" font-size="10" font-family="Arial" fill="#ffffff">• {{CARD1_POINT_3}}</text>
+      <text x="66" y="280" font-size="10" font-family="Arial" fill="#ffffff">• {{CARD1_POINT_4}}</text>
+      <text x="66" y="298" font-size="10" font-family="Arial" fill="#ffffff">• {{CARD1_POINT_5}}</text>
+      <text x="66" y="368" font-size="10" font-family="Arial" fill="#ffffff">• {{CARD1_POINT_6}}</text>
+    </g>
+
+    <!-- Card 2 -->
+    <g id="card-2">
+      <rect x="284" y="118" width="218" height="265" fill="#262626" rx="4"/>
+      <use data-icon="tabler-outline/receipt" x="348" y="136" width="36" height="36" fill="#ffffff"/>
+      <text x="314" y="202" font-size="13" font-weight="bold" font-family="Arial" fill="#62c7ef">{{CARD2_TITLE}}</text>
+      <text x="300" y="226" font-size="10" font-family="Arial" fill="#ffffff">• {{CARD2_POINT_1}}</text>
+      <text x="300" y="244" font-size="10" font-family="Arial" fill="#ffffff">• {{CARD2_POINT_2}}</text>
+      <text x="300" y="262" font-size="10" font-family="Arial" fill="#ffffff">• {{CARD2_POINT_3}}</text>
+      <text x="300" y="280" font-size="10" font-family="Arial" fill="#ffffff">• {{CARD2_POINT_4}}</text>
+    </g>
+
+    <!-- Card 3 -->
+    <g id="card-3">
+      <rect x="518" y="118" width="218" height="265" fill="#262626" rx="4"/>
+      <use data-icon="tabler-outline/chart-bar" x="582" y="136" width="36" height="36" fill="#ffffff"/>
+      <text x="548" y="202" font-size="13" font-weight="bold" font-family="Arial" fill="#62c7ef">{{CARD3_TITLE}}</text>
+      <text x="534" y="226" font-size="10" font-family="Arial" fill="#ffffff">• {{CARD3_POINT_1}}</text>
+      <text x="534" y="244" font-size="10" font-family="Arial" fill="#ffffff">• {{CARD3_POINT_2}}</text>
+      <text x="534" y="262" font-size="10" font-family="Arial" fill="#ffffff">• {{CARD3_POINT_3}}</text>
+      <text x="534" y="280" font-size="10" font-family="Arial" fill="#ffffff">• {{CARD3_POINT_4}}</text>
+    </g>
+
+    <!-- Card 4 -->
+    <g id="card-4">
+      <rect x="752" y="118" width="218" height="265" fill="#262626" rx="4"/>
+      <use data-icon="tabler-outline/shield-check" x="816" y="136" width="36" height="36" fill="#ffffff"/>
+      <text x="782" y="202" font-size="13" font-weight="bold" font-family="Arial" fill="#62c7ef">{{CARD4_TITLE}}</text>
+      <text x="768" y="226" font-size="10" font-family="Arial" fill="#ffffff">• {{CARD4_POINT_1}}</text>
+      <text x="768" y="244" font-size="10" font-family="Arial" fill="#ffffff">• {{CARD4_POINT_2}}</text>
+      <text x="768" y="262" font-size="10" font-family="Arial" fill="#ffffff">• {{CARD4_POINT_3}}</text>
+      <text x="768" y="280" font-size="10" font-family="Arial" fill="#ffffff">• {{CARD4_POINT_4}}</text>
+    </g>
+
+    <!-- Card 5 -->
+    <g id="card-5">
+      <rect x="986" y="118" width="244" height="265" fill="#262626" rx="4"/>
+      <use data-icon="tabler-outline/settings" x="1063" y="136" width="36" height="36" fill="#ffffff"/>
+      <text x="1016" y="202" font-size="13" font-weight="bold" font-family="Arial" fill="#62c7ef">{{CARD5_TITLE}}</text>
+      <text x="1002" y="226" font-size="10" font-family="Arial" fill="#ffffff">• {{CARD5_POINT_1}}</text>
+      <text x="1002" y="244" font-size="10" font-family="Arial" fill="#ffffff">• {{CARD5_POINT_2}}</text>
+      <text x="1002" y="262" font-size="10" font-family="Arial" fill="#ffffff">• {{CARD5_POINT_3}}</text>
+      <text x="1002" y="280" font-size="10" font-family="Arial" fill="#ffffff">• {{CARD5_POINT_4}}</text>
+    </g>
+
+  </g>
+
+  <!-- Bottom row: 3 wider cards with icon left + title + bullets -->
+  <g id="cards-bottom-row">
+
+    <!-- Bottom card 1 -->
+    <g id="bcard-1">
+      <rect x="50" y="400" width="370" height="218" fill="#262626" rx="4"/>
+      <use data-icon="tabler-outline/file-text" x="68" y="418" width="32" height="32" fill="#62c7ef"/>
+      <text x="116" y="435" font-size="13" font-weight="bold" font-family="Arial" fill="#62c7ef">{{BCARD1_TITLE}}</text>
+      <text x="66" y="468" font-size="10" font-family="Arial" fill="#ffffff">• {{BCARD1_POINT_1}}</text>
+      <text x="66" y="486" font-size="10" font-family="Arial" fill="#ffffff">• {{BCARD1_POINT_2}}</text>
+      <text x="66" y="504" font-size="10" font-family="Arial" fill="#ffffff">• {{BCARD1_POINT_3}}</text>
+    </g>
+
+    <!-- Bottom card 2 -->
+    <g id="bcard-2">
+      <rect x="440" y="400" width="370" height="218" fill="#262626" rx="4"/>
+      <use data-icon="tabler-outline/building-store" x="458" y="418" width="32" height="32" fill="#62c7ef"/>
+      <text x="506" y="435" font-size="13" font-weight="bold" font-family="Arial" fill="#62c7ef">{{BCARD2_TITLE}}</text>
+      <text x="456" y="468" font-size="10" font-family="Arial" fill="#ffffff">• {{BCARD2_POINT_1}}</text>
+      <text x="456" y="486" font-size="10" font-family="Arial" fill="#ffffff">• {{BCARD2_POINT_2}}</text>
+      <text x="456" y="504" font-size="10" font-family="Arial" fill="#ffffff">• {{BCARD2_POINT_3}}</text>
+    </g>
+
+    <!-- Bottom card 3 -->
+    <g id="bcard-3">
+      <rect x="830" y="400" width="400" height="218" fill="#262626" rx="4"/>
+      <use data-icon="tabler-outline/server" x="848" y="418" width="32" height="32" fill="#62c7ef"/>
+      <text x="896" y="435" font-size="13" font-weight="bold" font-family="Arial" fill="#62c7ef">{{BCARD3_TITLE}}</text>
+      <text x="846" y="468" font-size="10" font-family="Arial" fill="#ffffff">• {{BCARD3_POINT_1}}</text>
+      <text x="846" y="486" font-size="10" font-family="Arial" fill="#ffffff">• {{BCARD3_POINT_2}}</text>
+      <text x="846" y="504" font-size="10" font-family="Arial" fill="#ffffff">• {{BCARD3_POINT_3}}</text>
+    </g>
+
+  </g>
+
+  <!-- Footer -->
+  <g id="footer">
+    <text x="50" y="700" font-size="8" font-weight="bold" font-family="Arial" fill="#ffffff">{{PAGE_NUM}}</text>
+    <image href="swo_logo.svg" x="1153" y="672" width="87" height="31" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+
+</svg>

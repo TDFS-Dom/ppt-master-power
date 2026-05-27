@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <clipPath id="bgClipCM">
+      <rect x="0" y="0" width="1280" height="720"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1280" height="720" fill="#0d0d0d"/>
+  <image href="content_bg.png" x="0" y="-90" width="1280" height="854"
+         clip-path="url(#bgClipCM)" preserveAspectRatio="xMidYMid slice"/>
+  <rect x="0" y="0" width="1280" height="720" fill="#0d0d0d" fill-opacity="0.62"/>
+
+  <!-- Header -->
+  <g id="header">
+    <text x="50" y="54" font-size="12" font-family="Arial" fill="#62c7ef" letter-spacing="2">{{SECTION_NAME}}</text>
+    <text x="50" y="96" font-size="28" font-weight="bold" font-family="Arial" fill="#ffffff">{{PAGE_TITLE}}</text>
+  </g>
+
+  <!-- Table: coral header row (y=112 to y=154) -->
+  <g id="table-header">
+    <rect x="50"  y="112" width="140" height="42" fill="#f7675e"/>
+    <rect x="190" y="112" width="347" height="42" fill="#f7675e"/>
+    <rect x="537" y="112" width="347" height="42" fill="#f7675e"/>
+    <rect x="884" y="112" width="346" height="42" fill="#f7675e"/>
+    <!-- Header text -->
+    <text x="60"  y="138" font-size="12" font-weight="bold" font-family="Arial" fill="#ffffff">{{COL1_HEADER}}</text>
+    <text x="200" y="130" font-size="12" font-weight="bold" font-family="Arial" fill="#ffffff">{{COL2_HEADER}}</text>
+    <text x="547" y="130" font-size="12" font-weight="bold" font-family="Arial" fill="#ffffff">{{COL3_HEADER}}</text>
+    <text x="894" y="130" font-size="12" font-weight="bold" font-family="Arial" fill="#ffffff">{{COL4_HEADER}}</text>
+  </g>
+
+  <!-- Row 1 (y=154–233) -->
+  <g id="row-1">
+    <text x="60"  y="178" font-size="12" font-weight="bold" font-family="Arial" fill="#ffffff">{{ROW1_FEATURE}}</text>
+    <text x="200" y="170" font-size="12" font-family="Arial" fill="#ffffff">{{ROW1_COL2_LINE1}}</text>
+    <text x="200" y="186" font-size="12" font-family="Arial" fill="#ffffff">{{ROW1_COL2_LINE2}}</text>
+    <text x="547" y="170" font-size="12" font-family="Arial" fill="#ffffff">{{ROW1_COL3_LINE1}}</text>
+    <text x="547" y="186" font-size="12" font-family="Arial" fill="#ffffff">{{ROW1_COL3_LINE2}}</text>
+    <text x="894" y="170" font-size="12" font-family="Arial" fill="#ffffff">{{ROW1_COL4_LINE1}}</text>
+    <text x="894" y="186" font-size="12" font-family="Arial" fill="#ffffff">{{ROW1_COL4_LINE2}}</text>
+  </g>
+  <line x1="50" y1="233" x2="1230" y2="233" stroke="#ffffff" stroke-width="1"/>
+
+  <!-- Row 2 (y=233–312) -->
+  <g id="row-2">
+    <text x="60"  y="257" font-size="12" font-weight="bold" font-family="Arial" fill="#ffffff">{{ROW2_FEATURE}}</text>
+    <text x="200" y="249" font-size="12" font-family="Arial" fill="#ffffff">{{ROW2_COL2_LINE1}}</text>
+    <text x="200" y="265" font-size="12" font-family="Arial" fill="#ffffff">{{ROW2_COL2_LINE2}}</text>
+    <text x="547" y="249" font-size="12" font-family="Arial" fill="#ffffff">{{ROW2_COL3_LINE1}}</text>
+    <text x="547" y="265" font-size="12" font-family="Arial" fill="#ffffff">{{ROW2_COL3_LINE2}}</text>
+    <text x="894" y="249" font-size="12" font-family="Arial" fill="#ffffff">{{ROW2_COL4_LINE1}}</text>
+    <text x="894" y="265" font-size="12" font-family="Arial" fill="#ffffff">{{ROW2_COL4_LINE2}}</text>
+  </g>
+  <line x1="50" y1="312" x2="1230" y2="312" stroke="#ffffff" stroke-width="1"/>
+
+  <!-- Row 3 (y=312–391) -->
+  <g id="row-3">
+    <text x="60"  y="336" font-size="12" font-weight="bold" font-family="Arial" fill="#ffffff">{{ROW3_FEATURE}}</text>
+    <text x="200" y="328" font-size="12" font-family="Arial" fill="#ffffff">{{ROW3_COL2_LINE1}}</text>
+    <text x="200" y="344" font-size="12" font-family="Arial" fill="#ffffff">{{ROW3_COL2_LINE2}}</text>
+    <text x="547" y="328" font-size="12" font-family="Arial" fill="#ffffff">{{ROW3_COL3_LINE1}}</text>
+    <text x="547" y="344" font-size="12" font-family="Arial" fill="#ffffff">{{ROW3_COL3_LINE2}}</text>
+    <text x="894" y="328" font-size="12" font-family="Arial" fill="#ffffff">{{ROW3_COL4_LINE1}}</text>
+    <text x="894" y="344" font-size="12" font-family="Arial" fill="#ffffff">{{ROW3_COL4_LINE2}}</text>
+  </g>
+  <line x1="50" y1="391" x2="1230" y2="391" stroke="#ffffff" stroke-width="1"/>
+
+  <!-- Row 4 (y=391–470) -->
+  <g id="row-4">
+    <text x="60"  y="415" font-size="12" font-weight="bold" font-family="Arial" fill="#ffffff">{{ROW4_FEATURE}}</text>
+    <text x="200" y="407" font-size="12" font-family="Arial" fill="#ffffff">{{ROW4_COL2_LINE1}}</text>
+    <text x="200" y="423" font-size="12" font-family="Arial" fill="#ffffff">{{ROW4_COL2_LINE2}}</text>
+    <text x="547" y="407" font-size="12" font-family="Arial" fill="#ffffff">{{ROW4_COL3_LINE1}}</text>
+    <text x="547" y="423" font-size="12" font-family="Arial" fill="#ffffff">{{ROW4_COL3_LINE2}}</text>
+    <text x="894" y="407" font-size="12" font-family="Arial" fill="#ffffff">{{ROW4_COL4_LINE1}}</text>
+    <text x="894" y="423" font-size="12" font-family="Arial" fill="#ffffff">{{ROW4_COL4_LINE2}}</text>
+  </g>
+  <line x1="50" y1="470" x2="1230" y2="470" stroke="#ffffff" stroke-width="1"/>
+
+  <!-- Row 5 (y=470–549) -->
+  <g id="row-5">
+    <text x="60"  y="494" font-size="12" font-weight="bold" font-family="Arial" fill="#ffffff">{{ROW5_FEATURE}}</text>
+    <text x="200" y="486" font-size="12" font-family="Arial" fill="#ffffff">{{ROW5_COL2_LINE1}}</text>
+    <text x="200" y="502" font-size="12" font-family="Arial" fill="#ffffff">{{ROW5_COL2_LINE2}}</text>
+    <text x="547" y="486" font-size="12" font-family="Arial" fill="#ffffff">{{ROW5_COL3_LINE1}}</text>
+    <text x="547" y="502" font-size="12" font-family="Arial" fill="#ffffff">{{ROW5_COL3_LINE2}}</text>
+    <text x="894" y="486" font-size="12" font-family="Arial" fill="#ffffff">{{ROW5_COL4_LINE1}}</text>
+    <text x="894" y="502" font-size="12" font-family="Arial" fill="#ffffff">{{ROW5_COL4_LINE2}}</text>
+  </g>
+  <line x1="50" y1="549" x2="1230" y2="549" stroke="#ffffff" stroke-width="1"/>
+
+  <!-- Row 6 (y=549–628) -->
+  <g id="row-6">
+    <text x="60"  y="573" font-size="12" font-weight="bold" font-family="Arial" fill="#ffffff">{{ROW6_FEATURE}}</text>
+    <text x="200" y="565" font-size="12" font-family="Arial" fill="#ffffff">{{ROW6_COL2_LINE1}}</text>
+    <text x="200" y="581" font-size="12" font-family="Arial" fill="#ffffff">{{ROW6_COL2_LINE2}}</text>
+    <text x="547" y="565" font-size="12" font-family="Arial" fill="#ffffff">{{ROW6_COL3_LINE1}}</text>
+    <text x="547" y="581" font-size="12" font-family="Arial" fill="#ffffff">{{ROW6_COL3_LINE2}}</text>
+    <text x="894" y="565" font-size="12" font-family="Arial" fill="#ffffff">{{ROW6_COL4_LINE1}}</text>
+    <text x="894" y="581" font-size="12" font-family="Arial" fill="#ffffff">{{ROW6_COL4_LINE2}}</text>
+  </g>
+
+  <!-- Vertical column dividers (full height) -->
+  <line x1="190" y1="112" x2="190" y2="628" stroke="#ffffff" stroke-width="1"/>
+  <line x1="537" y1="112" x2="537" y2="628" stroke="#ffffff" stroke-width="1"/>
+  <line x1="884" y1="112" x2="884" y2="628" stroke="#ffffff" stroke-width="1"/>
+
+  <!-- Footer -->
+  <g id="footer">
+    <text x="50" y="700" font-size="8" font-weight="bold" font-family="Arial" fill="#ffffff">{{PAGE_NUM}}</text>
+    <image href="swo_logo.svg" x="1153" y="672" width="87" height="31" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+
+</svg>

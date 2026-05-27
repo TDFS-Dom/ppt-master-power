@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <clipPath id="contentBgClip">
+      <rect x="0" y="0" width="1280" height="720"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1280" height="720" fill="#0d0d0d"/>
+
+  <!-- Subtle background texture -->
+  <image href="content_bg.png" x="0" y="-90" width="1280" height="854"
+         clip-path="url(#contentBgClip)" preserveAspectRatio="xMidYMid slice"/>
+
+  <!-- Dark overlay to tone down texture -->
+  <rect x="0" y="0" width="1280" height="720" fill="#0d0d0d" fill-opacity="0.62"/>
+
+  <!-- Header zone -->
+  <g id="page-header">
+    <!-- Eyebrow section tag (ALL CAPS, coral) -->
+    <text x="50" y="68" font-size="12" font-family="Arial" fill="#62c7ef"
+          letter-spacing="2">{{SECTION_NAME}}</text>
+
+    <!-- Page title -->
+    <text x="50" y="116" font-size="28" font-weight="bold" font-family="Arial"
+          fill="#ffffff">{{PAGE_TITLE}}</text>
+  </g>
+
+  <!-- Content area placeholder -->
+  <g id="content-area">
+    <rect x="50" y="140" width="1180" height="500" fill="#262626" fill-opacity="0.3" rx="2"/>
+    <text x="640" y="415" text-anchor="middle" font-size="16" font-family="Arial"
+          fill="#4d5056">{{CONTENT_AREA}}</text>
+  </g>
+
+  <!-- Footer -->
+  <g id="page-footer">
+    <!-- Page number bottom-left -->
+    <text x="50" y="700" font-size="8" font-weight="bold" font-family="Arial"
+          fill="#ffffff">{{PAGE_NUM}}</text>
+
+    <!-- Logo bottom-right -->
+    <image href="swo_logo.svg" x="1153" y="672" width="87" height="31"
+           preserveAspectRatio="xMidYMid meet"/>
+  </g>
+
+</svg>

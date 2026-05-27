@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <clipPath id="bgClipPF">
+      <rect x="0" y="0" width="1280" height="720"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1280" height="720" fill="#0d0d0d"/>
+  <image href="content_bg.png" x="0" y="-90" width="1280" height="854"
+         clip-path="url(#bgClipPF)" preserveAspectRatio="xMidYMid slice"/>
+  <rect x="0" y="0" width="1280" height="720" fill="#0d0d0d" fill-opacity="0.62"/>
+
+  <!-- Header -->
+  <g id="header">
+    <text x="50" y="54" font-size="12" font-family="Arial" fill="#f7675e" letter-spacing="2">{{SECTION_NAME}}</text>
+    <text x="50" y="96" font-size="28" font-weight="bold" font-family="Arial" fill="#ffffff">{{PAGE_TITLE}}</text>
+  </g>
+
+  <!-- Column 1 panel body (teal bg) -->
+  <rect x="50" y="160" width="300" height="360" fill="#164749" fill-opacity="0.4" rx="6"/>
+
+  <!-- Column 2 panel body -->
+  <rect x="365" y="160" width="430" height="360" fill="#164749" fill-opacity="0.4" rx="6"/>
+
+  <!-- Column 3 panel body -->
+  <rect x="810" y="160" width="420" height="360" fill="#164749" fill-opacity="0.4" rx="6"/>
+
+  <!-- Cyan header bar Col 1 -->
+  <rect x="50" y="112" width="300" height="52" fill="#62c7ef" rx="4"/>
+  <text x="200" y="143" text-anchor="middle" font-size="16" font-weight="bold" font-family="Arial" fill="#0d0d0d">{{PHASE1_TITLE}}</text>
+
+  <!-- Cyan header bar Col 2 -->
+  <rect x="365" y="112" width="430" height="52" fill="#62c7ef" rx="4"/>
+  <text x="580" y="143" text-anchor="middle" font-size="16" font-weight="bold" font-family="Arial" fill="#0d0d0d">{{PHASE2_TITLE}}</text>
+
+  <!-- Cyan header bar Col 3 -->
+  <rect x="810" y="112" width="420" height="52" fill="#62c7ef" rx="4"/>
+  <text x="1020" y="143" text-anchor="middle" font-size="16" font-weight="bold" font-family="Arial" fill="#0d0d0d">{{PHASE3_TITLE}}</text>
+
+  <!-- Col 1 content bullets -->
+  <g id="col1-content">
+    <text x="65" y="192" font-size="10" font-weight="bold" font-family="Arial" fill="#f7675e">{{PHASE1_LABEL}}</text>
+    <text x="65" y="216" font-size="10" font-family="Arial" fill="#ffffff">• {{PHASE1_POINT_1}}</text>
+    <text x="65" y="234" font-size="10" font-family="Arial" fill="#ffffff">• {{PHASE1_POINT_2}}</text>
+    <text x="65" y="252" font-size="10" font-family="Arial" fill="#ffffff">• {{PHASE1_POINT_3}}</text>
+    <text x="65" y="270" font-size="10" font-family="Arial" fill="#ffffff">• {{PHASE1_POINT_4}}</text>
+    <text x="65" y="288" font-size="10" font-family="Arial" fill="#ffffff">• {{PHASE1_POINT_5}}</text>
+  </g>
+
+  <!-- Col 2 content — two sub-sections -->
+  <g id="col2-content">
+    <text x="380" y="192" font-size="10" font-weight="bold" font-family="Arial" fill="#ffffff">{{PHASE2_SECTION1_LABEL}}</text>
+    <text x="380" y="212" font-size="10" font-family="Arial" fill="#ffffff">• {{PHASE2_POINT_1}}</text>
+    <text x="380" y="230" font-size="10" font-family="Arial" fill="#ffffff">• {{PHASE2_POINT_2}}</text>
+    <text x="380" y="248" font-size="10" font-family="Arial" fill="#ffffff">• {{PHASE2_POINT_3}}</text>
+    <text x="380" y="266" font-size="10" font-family="Arial" fill="#ffffff">• {{PHASE2_POINT_4}}</text>
+    <line x1="380" y1="280" x2="785" y2="280" stroke="#62c7ef" stroke-width="0.8" stroke-opacity="0.5"/>
+    <text x="380" y="302" font-size="10" font-weight="bold" font-family="Arial" fill="#ffffff">{{PHASE2_SECTION2_LABEL}}</text>
+    <text x="380" y="322" font-size="10" font-family="Arial" fill="#ffffff">• {{PHASE2_POINT_5}}</text>
+    <text x="380" y="340" font-size="10" font-family="Arial" fill="#ffffff">• {{PHASE2_POINT_6}}</text>
+    <text x="380" y="358" font-size="10" font-family="Arial" fill="#ffffff">• {{PHASE2_POINT_7}}</text>
+    <text x="380" y="376" font-size="10" font-family="Arial" fill="#ffffff">• {{PHASE2_POINT_8}}</text>
+    <text x="380" y="400" font-size="10" font-family="Arial" fill="#ffffff">• {{PHASE2_POINT_9}}</text>
+  </g>
+
+  <!-- Col 3 content — two sub-sections -->
+  <g id="col3-content">
+    <text x="826" y="192" font-size="10" font-weight="bold" font-family="Arial" fill="#ffffff">{{PHASE3_SECTION1_LABEL}}</text>
+    <text x="826" y="212" font-size="10" font-family="Arial" fill="#ffffff">• {{PHASE3_POINT_1}}</text>
+    <text x="826" y="230" font-size="10" font-family="Arial" fill="#ffffff">• {{PHASE3_POINT_2}}</text>
+    <text x="826" y="248" font-size="10" font-family="Arial" fill="#ffffff">• {{PHASE3_POINT_3}}</text>
+    <line x1="826" y1="262" x2="1220" y2="262" stroke="#62c7ef" stroke-width="0.8" stroke-opacity="0.5"/>
+    <text x="826" y="284" font-size="10" font-weight="bold" font-family="Arial" fill="#ffffff">{{PHASE3_SECTION2_LABEL}}</text>
+    <text x="826" y="304" font-size="10" font-family="Arial" fill="#ffffff">• {{PHASE3_POINT_4}}</text>
+    <text x="826" y="322" font-size="10" font-family="Arial" fill="#ffffff">• {{PHASE3_POINT_5}}</text>
+    <text x="826" y="340" font-size="10" font-family="Arial" fill="#ffffff">• {{PHASE3_POINT_6}}</text>
+    <text x="826" y="358" font-size="10" font-family="Arial" fill="#ffffff">• {{PHASE3_POINT_7}}</text>
+    <text x="826" y="376" font-size="10" font-family="Arial" fill="#ffffff">• {{PHASE3_POINT_8}}</text>
+  </g>
+
+  <!-- Timeline section -->
+  <!-- Cyan elapsed time bar: cols 1+2 combined -->
+  <rect x="50" y="534" width="745" height="24" fill="#62c7ef" rx="3"/>
+  <text x="422" y="550" text-anchor="middle" font-size="11" font-family="Arial" fill="#0d0d0d">{{PHASE12_ELAPSED_TIME}}</text>
+
+  <!-- Cyan elapsed time bar: col 3 -->
+  <rect x="810" y="534" width="420" height="24" fill="#62c7ef" rx="3"/>
+  <text x="1020" y="550" text-anchor="middle" font-size="11" font-family="Arial" fill="#0d0d0d">{{PHASE3_ELAPSED_TIME}}</text>
+
+  <!-- Coral duration bar: col 1 -->
+  <rect x="50" y="566" width="300" height="24" fill="#f7675e" rx="3"/>
+  <text x="200" y="582" text-anchor="middle" font-size="11" font-family="Arial" fill="#ffffff">{{PHASE1_DURATION}}</text>
+
+  <!-- Coral duration bar: col 2 -->
+  <rect x="365" y="566" width="430" height="24" fill="#f7675e" rx="3"/>
+  <text x="580" y="582" text-anchor="middle" font-size="11" font-family="Arial" fill="#ffffff">{{PHASE2_DURATION}}</text>
+
+  <!-- Coral duration bar: col 3 -->
+  <rect x="810" y="566" width="420" height="24" fill="#f7675e" rx="3"/>
+  <text x="1020" y="582" text-anchor="middle" font-size="11" font-family="Arial" fill="#ffffff">{{PHASE3_DURATION}}</text>
+
+  <!-- Customer involvement label -->
+  <text x="50" y="614" font-size="11" font-family="Arial" fill="#ffffff">{{INVOLVEMENT_LABEL}}</text>
+
+  <!-- Footnote -->
+  <text x="50" y="640" font-size="8" font-family="Arial" fill="#a1a7ae">{{FOOTNOTE}}</text>
+
+  <!-- Footer -->
+  <g id="footer">
+    <text x="50" y="700" font-size="8" font-weight="bold" font-family="Arial" fill="#ffffff">{{PAGE_NUM}}</text>
+    <image href="swo_logo.svg" x="1153" y="672" width="87" height="31" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+
+</svg>

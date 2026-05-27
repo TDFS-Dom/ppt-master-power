@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <clipPath id="bgClip4">
+      <rect x="0" y="0" width="1280" height="720"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1280" height="720" fill="#0d0d0d"/>
+  <image href="content_bg.png" x="0" y="-90" width="1280" height="854"
+         clip-path="url(#bgClip4)" preserveAspectRatio="xMidYMid slice"/>
+  <rect x="0" y="0" width="1280" height="720" fill="#0d0d0d" fill-opacity="0.62"/>
+
+  <!-- Header — larger title for this layout -->
+  <g id="header">
+    <text x="50" y="54" font-size="16" font-weight="bold" font-family="Arial" fill="#2c8f92" letter-spacing="2">{{SECTION_NAME}}</text>
+    <text x="50" y="118" font-size="32" font-weight="bold" font-family="Arial" fill="#ffffff">{{PAGE_TITLE}}</text>
+  </g>
+
+  <!-- Bullet list — large items -->
+  <g id="bullets">
+
+    <!-- Item 1 -->
+    <text x="50" y="168" font-size="18" font-family="Arial" fill="#ffffff">•</text>
+    <text x="80" y="168" font-size="18" font-family="Arial" fill="#ffffff">{{ITEM1}}</text>
+
+    <!-- Item 2 -->
+    <text x="50" y="208" font-size="18" font-family="Arial" fill="#ffffff">•</text>
+    <text x="80" y="208" font-size="18" font-family="Arial" fill="#ffffff">{{ITEM2}}</text>
+
+    <!-- Item 3 -->
+    <text x="50" y="248" font-size="18" font-family="Arial" fill="#ffffff">•</text>
+    <text x="80" y="248" font-size="18" font-family="Arial" fill="#ffffff">{{ITEM3}}</text>
+
+    <!-- Item 4 -->
+    <text x="50" y="288" font-size="18" font-family="Arial" fill="#ffffff">•</text>
+    <text x="80" y="288" font-size="18" font-family="Arial" fill="#ffffff">{{ITEM4}}</text>
+
+    <!-- Item 5 — highlighted coral -->
+    <text x="50" y="344" font-size="20" font-family="Arial" fill="#f7675e">•</text>
+    <text x="80" y="344" font-size="20" font-weight="bold" font-family="Arial" fill="#f7675e">{{HIGHLIGHT_ITEM}}</text>
+
+  </g>
+
+  <!-- Bottom category tags (3 colored labels) -->
+  <g id="category-tags">
+
+    <!-- Tag 1 — Royal Blue -->
+    <polygon points="50,460 420,460 460,500 420,540 50,540" fill="#3366ff"/>
+    <text x="230" y="506" text-anchor="middle" font-size="14" font-weight="bold" font-family="Arial" fill="#ffffff">{{TAG1_LABEL}}</text>
+
+    <!-- Tag 2 — Teal -->
+    <polygon points="470,460 815,460 855,500 815,540 470,540 510,500" fill="#6bd0d3"/>
+    <text x="655" y="506" text-anchor="middle" font-size="14" font-weight="bold" font-family="Arial" fill="#0d0d0d">{{TAG2_LABEL}}</text>
+
+    <!-- Tag 3 — Coral -->
+    <polygon points="865,460 1230,460 1230,540 865,540 905,500" fill="#f7675e"/>
+    <text x="1047" y="506" text-anchor="middle" font-size="14" font-weight="bold" font-family="Arial" fill="#ffffff">{{TAG3_LABEL}}</text>
+
+  </g>
+
+  <!-- Footer -->
+  <g id="footer">
+    <text x="50" y="700" font-size="8" font-weight="bold" font-family="Arial" fill="#ffffff">{{PAGE_NUM}}</text>
+    <image href="swo_logo.svg" x="1153" y="672" width="87" height="31" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+
+</svg>

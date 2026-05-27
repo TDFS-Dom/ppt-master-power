@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <clipPath id="endingBgClip">
+      <rect x="0" y="0" width="1280" height="720"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1280" height="720" fill="#0d0d0d"/>
+
+  <!-- Full-bleed background image (same dramatic chapter photo) -->
+  <image href="chapter_full_bg.jpg" x="0" y="0" width="1280" height="720"
+         clip-path="url(#endingBgClip)" preserveAspectRatio="xMidYMid slice"/>
+
+  <!-- Dark overlay -->
+  <rect x="0" y="0" width="1280" height="720" fill="#0d0d0d" fill-opacity="0.72"/>
+
+  <!-- Thank you text -->
+  <g id="ending-content">
+    <text x="50" y="150" font-size="58" font-weight="bold" font-family="Arial"
+          fill="#ffffff">{{THANK_YOU}}</text>
+
+    <!-- Contact / URL -->
+    <text x="50" y="205" font-size="18" font-family="Arial" fill="#ffffff">{{CONTACT_INFO}}</text>
+  </g>
+
+  <!-- Logo bottom-right -->
+  <g id="logo">
+    <image href="swo_logo.svg" x="1153" y="672" width="87" height="31"
+           preserveAspectRatio="xMidYMid meet"/>
+  </g>
+
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <clipPath id="bgClip7">
+      <rect x="0" y="0" width="1280" height="720"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1280" height="720" fill="#0d0d0d"/>
+  <image href="content_bg.png" x="0" y="-90" width="1280" height="854"
+         clip-path="url(#bgClip7)" preserveAspectRatio="xMidYMid slice"/>
+  <rect x="0" y="0" width="1280" height="720" fill="#0d0d0d" fill-opacity="0.62"/>
+
+  <!-- Header -->
+  <g id="header">
+    <text x="50" y="54" font-size="12" font-family="Arial" fill="#62c7ef" letter-spacing="2">{{SECTION_NAME}}</text>
+    <text x="50" y="96" font-size="28" font-weight="bold" font-family="Arial" fill="#ffffff">{{PAGE_TITLE}}</text>
+  </g>
+
+  <!-- Left box (Option A) -->
+  <g id="box-left">
+    <rect x="50" y="118" width="565" height="510" fill="#0d0d0d" fill-opacity="0.1" rx="6"/>
+    <rect x="50" y="118" width="565" height="510" fill="none" stroke="#4e535a" stroke-width="1.75" rx="6"/>
+
+    <!-- Image/logo area top -->
+    <rect x="66" y="134" width="533" height="130" fill="#262626" fill-opacity="0.4" rx="4"/>
+    <use data-icon="tabler-filled/brand-aws" x="286" y="154" width="90" height="90" fill="#ffffff"/>
+
+    <!-- Cyan bold heading -->
+    <text x="333" y="294" text-anchor="middle" font-size="16" font-weight="bold" font-family="Arial" fill="#62c7ef">{{LEFT_TITLE}}</text>
+    <text x="333" y="318" text-anchor="middle" font-size="16" font-weight="bold" font-family="Arial" fill="#62c7ef">{{LEFT_SUBTITLE}}</text>
+
+    <!-- Underline -->
+    <line x1="170" y1="326" x2="496" y2="326" stroke="#ffffff" stroke-width="1.68"/>
+
+    <!-- Dash bullet list -->
+    <text x="82" y="360" font-size="14" font-family="Arial" fill="#ffffff">— {{LEFT_POINT_1}}</text>
+    <text x="82" y="388" font-size="14" font-family="Arial" fill="#ffffff">— {{LEFT_POINT_2}}</text>
+    <text x="82" y="416" font-size="14" font-family="Arial" fill="#ffffff">— {{LEFT_POINT_3}}</text>
+    <text x="82" y="444" font-size="14" font-family="Arial" fill="#ffffff">— {{LEFT_POINT_4}}</text>
+    <text x="82" y="472" font-size="14" font-family="Arial" fill="#ffffff">— {{LEFT_POINT_5}}</text>
+    <text x="82" y="500" font-size="14" font-family="Arial" fill="#ffffff">— {{LEFT_POINT_6}}</text>
+    <text x="82" y="528" font-size="14" font-family="Arial" fill="#ffffff">— {{LEFT_POINT_7}}</text>
+    <text x="82" y="556" font-size="14" font-family="Arial" fill="#ffffff">— {{LEFT_POINT_8}}</text>
+  </g>
+
+  <!-- VS center -->
+  <g id="vs-divider">
+    <text x="640" y="382" text-anchor="middle" font-size="18" font-weight="bold" font-family="Arial" fill="#ffffff">VS</text>
+    <!-- Vertical dashed line -->
+    <line x1="640" y1="130" x2="640" y2="360" stroke="#4e535a" stroke-width="1" stroke-dasharray="4,4"/>
+    <line x1="640" y1="400" x2="640" y2="628" stroke="#4e535a" stroke-width="1" stroke-dasharray="4,4"/>
+  </g>
+
+  <!-- Right box (Option B) -->
+  <g id="box-right">
+    <rect x="665" y="118" width="565" height="510" fill="#0d0d0d" fill-opacity="0.1" rx="6"/>
+    <rect x="665" y="118" width="565" height="510" fill="none" stroke="#4e535a" stroke-width="1.75" rx="6"/>
+
+    <!-- Image/logo area top -->
+    <rect x="681" y="134" width="533" height="130" fill="#262626" fill-opacity="0.4" rx="4"/>
+    <use data-icon="tabler-filled/building" x="901" y="154" width="90" height="90" fill="#ffffff"/>
+
+    <!-- Cyan bold heading -->
+    <text x="948" y="294" text-anchor="middle" font-size="16" font-weight="bold" font-family="Arial" fill="#62c7ef">{{RIGHT_TITLE}}</text>
+    <text x="948" y="318" text-anchor="middle" font-size="16" font-weight="bold" font-family="Arial" fill="#62c7ef">{{RIGHT_SUBTITLE}}</text>
+
+    <!-- Underline -->
+    <line x1="787" y1="326" x2="1111" y2="326" stroke="#ffffff" stroke-width="1.68"/>
+
+    <!-- Dash bullet list -->
+    <text x="697" y="360" font-size="14" font-family="Arial" fill="#ffffff">— {{RIGHT_POINT_1}}</text>
+    <text x="697" y="388" font-size="14" font-family="Arial" fill="#ffffff">— {{RIGHT_POINT_2}}</text>
+    <text x="697" y="416" font-size="14" font-family="Arial" fill="#ffffff">— {{RIGHT_POINT_3}}</text>
+    <text x="697" y="444" font-size="14" font-family="Arial" fill="#ffffff">— {{RIGHT_POINT_4}}</text>
+    <text x="697" y="472" font-size="14" font-family="Arial" fill="#ffffff">— {{RIGHT_POINT_5}}</text>
+    <text x="697" y="500" font-size="14" font-family="Arial" fill="#ffffff">— {{RIGHT_POINT_6}}</text>
+    <text x="697" y="528" font-size="14" font-family="Arial" fill="#ffffff">— {{RIGHT_POINT_7}}</text>
+    <text x="697" y="556" font-size="14" font-family="Arial" fill="#ffffff">— {{RIGHT_POINT_8}}</text>
+  </g>
+
+  <!-- Footer -->
+  <g id="footer">
+    <text x="50" y="700" font-size="8" font-weight="bold" font-family="Arial" fill="#ffffff">{{PAGE_NUM}}</text>
+    <image href="swo_logo.svg" x="1153" y="672" width="87" height="31" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+
+</svg>

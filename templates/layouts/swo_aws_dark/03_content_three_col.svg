@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="1280" height="720" viewBox="0 0 1280 720">
+  <defs>
+    <clipPath id="bgClip6">
+      <rect x="0" y="0" width="1280" height="720"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="1280" height="720" fill="#0d0d0d"/>
+  <image href="content_bg.png" x="0" y="-90" width="1280" height="854"
+         clip-path="url(#bgClip6)" preserveAspectRatio="xMidYMid slice"/>
+  <rect x="0" y="0" width="1280" height="720" fill="#0d0d0d" fill-opacity="0.62"/>
+
+  <!-- Header -->
+  <g id="header">
+    <text x="50" y="54" font-size="12" font-family="Arial" fill="#2c8f92" letter-spacing="2">{{SECTION_NAME}}</text>
+    <text x="50" y="96" font-size="28" font-weight="bold" font-family="Arial" fill="#ffffff">{{PAGE_TITLE}}</text>
+  </g>
+
+  <!-- 3 equal columns with rounded bordered boxes -->
+
+  <!-- Column 1 -->
+  <g id="col-1">
+    <rect x="50" y="120" width="383" height="508" fill="#0d0d0d" fill-opacity="0.3" rx="12"/>
+    <rect x="50" y="120" width="383" height="508" fill="none" stroke="#4d5056" stroke-width="1.75" rx="12"/>
+
+    <!-- Icon area top-center -->
+    <use data-icon="tabler-filled/settings" x="202" y="140" width="80" height="80" fill="#62c7ef"/>
+
+    <!-- Cyan heading -->
+    <text x="242" y="256" text-anchor="middle" font-size="15" font-weight="bold" font-family="Arial" fill="#62c7ef">{{COL1_TITLE}}</text>
+    <text x="242" y="278" text-anchor="middle" font-size="15" font-weight="bold" font-family="Arial" fill="#62c7ef">{{COL1_SUBTITLE}}</text>
+
+    <!-- Dash bullets -->
+    <text x="76" y="320" font-size="14" font-family="Arial" fill="#ffffff">— {{COL1_POINT_1}}</text>
+    <text x="76" y="350" font-size="14" font-family="Arial" fill="#ffffff">— {{COL1_POINT_2}}</text>
+    <text x="76" y="380" font-size="14" font-family="Arial" fill="#ffffff">— {{COL1_POINT_3}}</text>
+    <text x="76" y="410" font-size="14" font-family="Arial" fill="#ffffff">— {{COL1_POINT_4}}</text>
+    <text x="76" y="440" font-size="14" font-family="Arial" fill="#ffffff">— {{COL1_POINT_5}}</text>
+    <text x="76" y="470" font-size="14" font-family="Arial" fill="#ffffff">— {{COL1_POINT_6}}</text>
+    <text x="76" y="500" font-size="14" font-family="Arial" fill="#ffffff">— {{COL1_POINT_7}}</text>
+    <text x="76" y="530" font-size="14" font-family="Arial" fill="#ffffff">— {{COL1_POINT_8}}</text>
+    <text x="76" y="560" font-size="14" font-family="Arial" fill="#ffffff">— {{COL1_POINT_9}}</text>
+  </g>
+
+  <!-- Column 2 -->
+  <g id="col-2">
+    <rect x="449" y="120" width="383" height="508" fill="#0d0d0d" fill-opacity="0.3" rx="12"/>
+    <rect x="449" y="120" width="383" height="508" fill="none" stroke="#4d5056" stroke-width="1.75" rx="12"/>
+
+    <use data-icon="tabler-filled/world" x="601" y="140" width="80" height="80" fill="#62c7ef"/>
+
+    <text x="641" y="256" text-anchor="middle" font-size="15" font-weight="bold" font-family="Arial" fill="#62c7ef">{{COL2_TITLE}}</text>
+    <text x="641" y="278" text-anchor="middle" font-size="15" font-weight="bold" font-family="Arial" fill="#62c7ef">{{COL2_SUBTITLE}}</text>
+
+    <text x="475" y="320" font-size="14" font-family="Arial" fill="#ffffff">— {{COL2_POINT_1}}</text>
+    <text x="475" y="350" font-size="14" font-family="Arial" fill="#ffffff">— {{COL2_POINT_2}}</text>
+    <text x="475" y="380" font-size="14" font-family="Arial" fill="#ffffff">— {{COL2_POINT_3}}</text>
+    <text x="475" y="410" font-size="14" font-family="Arial" fill="#ffffff">— {{COL2_POINT_4}}</text>
+    <text x="475" y="440" font-size="14" font-family="Arial" fill="#ffffff">— {{COL2_POINT_5}}</text>
+    <text x="475" y="470" font-size="14" font-family="Arial" fill="#ffffff">— {{COL2_POINT_6}}</text>
+  </g>
+
+  <!-- Column 3 -->
+  <g id="col-3">
+    <rect x="848" y="120" width="382" height="508" fill="#0d0d0d" fill-opacity="0.3" rx="12"/>
+    <rect x="848" y="120" width="382" height="508" fill="none" stroke="#4d5056" stroke-width="1.75" rx="12"/>
+
+    <use data-icon="tabler-filled/chart-bar" x="999" y="140" width="80" height="80" fill="#62c7ef"/>
+
+    <text x="1039" y="256" text-anchor="middle" font-size="15" font-weight="bold" font-family="Arial" fill="#62c7ef">{{COL3_TITLE}}</text>
+    <text x="1039" y="278" text-anchor="middle" font-size="15" font-weight="bold" font-family="Arial" fill="#62c7ef">{{COL3_SUBTITLE}}</text>
+
+    <text x="874" y="320" font-size="14" font-family="Arial" fill="#ffffff">— {{COL3_POINT_1}}</text>
+    <text x="874" y="350" font-size="14" font-family="Arial" fill="#ffffff">— {{COL3_POINT_2}}</text>
+    <text x="874" y="380" font-size="14" font-family="Arial" fill="#ffffff">— {{COL3_POINT_3}}</text>
+    <text x="874" y="410" font-size="14" font-family="Arial" fill="#ffffff">— {{COL3_POINT_4}}</text>
+    <text x="874" y="440" font-size="14" font-family="Arial" fill="#ffffff">— {{COL3_POINT_5}}</text>
+    <text x="874" y="470" font-size="14" font-family="Arial" fill="#ffffff">— {{COL3_POINT_6}}</text>
+  </g>
+
+  <!-- Footer -->
+  <g id="footer">
+    <text x="50" y="700" font-size="8" font-weight="bold" font-family="Arial" fill="#ffffff">{{PAGE_NUM}}</text>
+    <image href="swo_logo.svg" x="1153" y="672" width="87" height="31" preserveAspectRatio="xMidYMid meet"/>
+  </g>
+
+</svg>

@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "total": 2,
+    "defaultViewBox": "0 0 1280 720",
+    "formats": ["ppt169"],
+    "standardFiles": [
+      "design_spec.md",
+      "01_cover.svg",
+      "02_toc.svg",
+      "02_chapter.svg",
+      "03_content.svg",
+      "04_ending.svg"
+    ],
+    "standardPageTypes": ["cover", "toc", "chapter", "content", "ending"],
+    "updated": "2026-05-27"
+  },
+  "categories": {
+    "brand": {
+      "label": "Brand Style Templates",
+      "layouts": ["swo_aws_dark", "mckinsey"]
+    }
+  },
+  "quickLookup": {
+    "strategy": ["mckinsey"],
+    "technology": ["swo_aws_dark"],
+    "cloud": ["swo_aws_dark"],
+    "consulting": ["mckinsey"],
+    "enterprise": ["swo_aws_dark", "mckinsey"],
+    "finance": ["mckinsey"]
+  },
+  "layouts": {
+    "swo_aws_dark": {
+      "label": "SoftwareOne AWS Dark Theme",
+      "summary": "Template dark-theme dành cho trình bày cloud/AI enterprise — nền đen với hệ accent Coral/Cyan/Teal",
+      "tone": "Corporate hiện đại, tech-forward, dark premium, enterprise cloud",
+      "themeMode": "Dark theme (#0d0d0d background + Coral #f7675e / Cyan #62c7ef / Teal #2c8f92 accents)",
+      "assets": [
+        "cover_bg.jpg",
+        "content_bg.png",
+        "chapter_bg.png",
+        "chapter_full_bg.jpg",
+        "swo_logo.svg",
+        "chapter_split_bg.jpg",
+        "chapter_split_bg2.jpg",
+        "chapter_split_bg3.png",
+        "cover_hero_bg.jpg",
+        "cover_speed_bg.jpg"
+      ],
+      "keywords": ["SoftwareOne", "AWS", "Cloud", "Dark", "Enterprise", "Presales"]
+    },
+    "mckinsey": {
+      "label": "McKinsey Style Template",
+      "summary": "Template phong cách tư vấn chiến lược — data-driven, cấu trúc rõ ràng, whitespace chuyên nghiệp",
+      "tone": "Data-driven, structured thinking, professional whitespace, minimalist premium",
+      "themeMode": "Light theme (white background + McKinsey Blue accent)",
+      "keywords": ["McKinsey", "Consulting", "Structured", "Executive presentation"]
+    }
+  }
+}
